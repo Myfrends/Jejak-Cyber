@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="t d">
+  <title id="t">Ilustrasi laptop dengan terminal</title>
+  <desc id="d">Laptop menampilkan jendela terminal dengan perintah dan kursor berkedip, melambangkan langkah awal belajar keamanan siber.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10302b"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <g opacity="0.25" fill="#3ddbc0" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="16">
+    <text x="40" y="60">01001000 01100001 01100011 01101011</text>
+    <text x="470" y="90">10110100 01110011 01100101 01100011</text>
+    <text x="60" y="410">00110101 01001001 01001110 01000110</text>
+    <text x="500" y="420">01101111 01110010 01101101 01100001</text>
+  </g>
+  <rect x="150" y="70" width="500" height="290" rx="16" fill="#1c2430" stroke="#3ddbc0" stroke-opacity="0.5" stroke-width="2"/>
+  <rect x="170" y="90" width="460" height="250" rx="8" fill="#0d1117"/>
+  <circle cx="190" cy="108" r="5" fill="#ff6b6b"/><circle cx="208" cy="108" r="5" fill="#ffd166"/><circle cx="226" cy="108" r="5" fill="#3ddbc0"/>
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="19">
+    <text x="190" y="155" fill="#3ddbc0">$ whoami</text>
+    <text x="190" y="185" fill="#e6edf3" fill-opacity="0.85">mahasiswa-ti-unjaya</text>
+    <text x="190" y="225" fill="#3ddbc0">$ belajar --topik keamanan-siber</text>
+    <text x="190" y="255" fill="#e6edf3" fill-opacity="0.85">memulai semester pertama...</text>
+    <text x="190" y="295" fill="#3ddbc0">$</text>
+    <rect x="212" y="279" width="12" height="22" fill="#3ddbc0"/>
+  </g>
+  <path d="M110 360 H690 L665 395 H135 Z" fill="#2a3442"/>
+  <rect x="340" y="360" width="120" height="8" rx="4" fill="#0d1117" opacity="0.6"/>
+</svg>
